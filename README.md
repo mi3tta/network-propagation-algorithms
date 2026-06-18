@@ -1,2 +1,12 @@
 # network-propagation-algorithms
-Collection of graph-based algorithms for analysing and propagating actions in a computer network.
+This is a collection of graph-based algorithms for analysing and propagating actions in a computer network.
+
+Computers are modelled as graph vertices and network connections as weighted edges. The algorithms determine:
+
+- Communication path validity
+- Network reachability
+- Optimal source computers
+- Fastest propagation paths
+- Security-aware network traversal
+
+This was developed using C and focuses on efficient graph algorithms, dynamic memory management, and algorithm design.
