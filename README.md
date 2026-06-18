@@ -1,5 +1,5 @@
 # network-propagation-algorithms
-This is a collection of graph-based algorithms for analysing and propagating actions in a computer network.
+This is a collection of graph-based algorithms for analysing and propagating actions in a computer network, developed for UNSW coursework
 
 Computers are modelled as graph vertices and network connections as weighted edges. The algorithms determine:
 
